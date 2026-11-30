@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About - Semantic Multi-Page Website</title>
-  <meta name="description" content="Learn about our mission, team, and accessible web architecture.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About page explaining semantic HTML structure, accessibility, and our learning goals." />
+  <title>About | Semantic Multi-Page Website</title>
 </head>
-<body>
+<body id="top">
+  <a href="#main-content">Skip to main content</a>
+
   <header>
     <h1>Semantic Multi-Page Website</h1>
+    <img src="images/decorative-banner.png" alt="" />
     <nav aria-label="Primary Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -19,37 +22,36 @@
     </nav>
   </header>
 
-  <main>
-    <h2>About Us</h2>
+  <main id="main-content">
+    <h2>About This Project</h2>
+    <p><span aria-hidden="true">&#10022;</span> Built to practice clean landmarks, keyboard navigation, and accessible markup.</p>
 
-    <section>
-      <h3>Our Mission</h3>
+    <section aria-labelledby="mission-heading">
+      <h3 id="mission-heading">Core Mission</h3>
       <article>
-        <h4>Accessible Foundations</h4>
-        <p>We build <strong>accessible</strong> websites that work reliably for <em>every</em> visitor and assistive technology.</p>
+        <h4>Semantic Landmarks</h4>
+        <p>Using <strong>semantic elements</strong> clarifies document structure for both browsers and assistive technologies.</p>
       </article>
       <article>
-        <h4>Clear Document Structure</h4>
-        <p>Using semantic landmarks helps screen readers and search engines understand page hierarchy without clutter.</p>
+        <h4>Inclusive Access</h4>
+        <p>Clear labels and <em>descriptive link text</em> help every visitor navigate smoothly.</p>
       </article>
     </section>
 
-    <section>
-      <h3>Core Principles</h3>
-      <p>Every page maintains consistent landmarks and logical heading levels from top to bottom.</p>
-      <div class="layout-note">
-        <p>Wrapper container used only where grouping visual utility notes is necessary.</p>
-      </div>
+    <section aria-labelledby="practice-heading">
+      <h3 id="practice-heading">Hands-On Practice</h3>
+      <p>Review the <a href="schedule.html">workshop schedule</a> before completing the <a href="register.html">registration form</a>.</p>
     </section>
 
-    <aside>
-      <h3>Quick Tip</h3>
-      <p>Navigate to the schedule or registration page using the top menu at any time.</p>
+    <aside aria-label="Study Tip">
+      <h3>Study Tip</h3>
+      <p>Test keyboard tab order from the top of the page before submitting your work.</p>
     </aside>
   </main>
 
   <footer>
-    <p>&copy; 2026 Semantic Multi-Page Website. All rights reserved.</p>
+    <a href="#top" aria-label="Back to top">&#8593;</a>
+    <p>&copy; 2026 Haramaya Tech &amp; Coding Hub. All rights reserved.</p>
   </footer>
 </body>
 </html>
