@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Haramaya Tech &amp; Coding Hub - Home</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Home page of the Semantic and Accessible Multi-Page Website." />
+  <title>Home | Semantic Multi-Page Website</title>
 </head>
-<body>
+<body id="top">
+  <a href="#main-content">Skip to main content</a>
+
   <header>
-    <h1>Haramaya Tech &amp; Coding Hub</h1>
+    <h1>Semantic Multi-Page Website</h1>
+    <img src="images/decorative-banner.png" alt="" />
     <nav aria-label="Primary Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -18,20 +22,14 @@
     </nav>
   </header>
 
-  <main>
-    <section>
-      <h2>Mission and Learning Approach</h2>
-      <p>Haramaya Tech &amp; Coding Hub helps students build strong foundations in software development, structured problem-solving, and clean semantic HTML5.</p>
-      <p>Sessions focus on practical exercises, clear documentation, and accessible web design so learners can build confidence step by step.</p>
-    </section>
-
-    <section>
-      <h2>Study Tracks and Community</h2>
-      <p>Browse our weekly workshop schedule or register for an upcoming session to collaborate with peers and practice real-world skills.</p>
-    </section>
+  <main id="main-content">
+    <h2>Welcome to Our Learning Portal</h2>
+    <p><span aria-hidden="true">&#10022;</span> Structured, accessible web pages built with semantic HTML.</p>
+    <p>Explore our <a href="schedule.html">weekly workshop schedule</a> or <a href="register.html">create a member account</a>.</p>
   </main>
 
   <footer>
+    <a href="#top" aria-label="Back to top">&#8593;</a>
     <p>&copy; 2026 Haramaya Tech &amp; Coding Hub. All rights reserved.</p>
   </footer>
 </body>
