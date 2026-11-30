@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Registration form with HTML5 native validation for Haramaya Tech & Coding Hub." />
+  <meta name="description" content="Accessible member registration form with native HTML5 validation." />
   <title>Register | Semantic Multi-Page Website</title>
 </head>
-<body>
+<body id="top">
+  <a href="#main-content">Skip to main content</a>
+
   <header>
     <h1>Semantic Multi-Page Website</h1>
+    <img src="images/decorative-banner.png" alt="" />
     <nav aria-label="Primary Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -19,8 +22,9 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <h2>Member Registration</h2>
+    <p><span aria-hidden="true">&#10022;</span> Complete the form below using native browser validation.</p>
 
     <form action="/submit" method="post">
       <fieldset>
@@ -149,6 +153,7 @@
   </main>
 
   <footer>
+    <a href="#top" aria-label="Back to top">&#8593;</a>
     <p>&copy; 2026 Haramaya Tech &amp; Coding Hub. All rights reserved.</p>
   </footer>
 </body>
