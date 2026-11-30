@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Weekly training schedule, media highlights, and location map for Haramaya Tech & Coding Hub." />
+  <title>Schedule | Semantic Multi-Page Website</title>
+</head>
+<body>
+  <header>
+    <h1>Semantic Multi-Page Website</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Weekly Training Schedule</h2>
+
+    <section aria-labelledby="schedule-table-heading">
+      <h3 id="schedule-table-heading">Session Timetable</h3>
+      <table>
+        <caption>Haramaya Tech &amp; Coding Hub Weekly Sessions</caption>
+        <thead>
+          <tr>
+            <th scope="col">Session</th>
+            <th scope="col">Day &amp; Time</th>
+            <th scope="col">Track</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Semantic HTML Foundations</th>
+            <td>Monday, 09:00 - 11:00</td>
+            <td>Frontend</td>
+          </tr>
+          <tr>
+            <th scope="row">Accessibility &amp; ARIA</th>
+            <td>Tuesday, 14:00 - 16:00</td>
+            <td>Frontend</td>
+          </tr>
+          <tr>
+            <th scope="row">Git &amp; Collaborative Workflow</th>
+            <td>Wednesday, 10:00 - 12:00</td>
+            <td>Engineering</td>
+          </tr>
+          <tr>
+            <th scope="row">Database Design Lab</th>
+            <td>Thursday, 14:00 - 16:00</td>
+            <td>Backend</td>
+          </tr>
+          <tr>
+            <th scope="row">Code Review &amp; Demo</th>
+            <td>Friday, 15:00 - 17:00</td>
+            <td>All Tracks</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="media-heading">
+      <h3 id="media-heading">Media Highlights</h3>
+
+      <figure>
+        <img src="../media/campus-lab.jpg" alt="Students practicing web structure in a coding lab" />
+        <figcaption>Figure 1: Collaborative coding practice session.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="../media/workshop-board.jpg" alt="Diagram showing semantic page sections on a board" />
+        <figcaption>Figure 2: Planning semantic landmarks and page layout.</figcaption>
+      </figure>
+
+      <video controls preload="metadata">
+        <source src="../media/intro-session.mp4" type="video/mp4" />
+        <p>Your browser does not support HTML5 video. <a href="../media/intro-session.mp4" download>Download the video</a>.</p>
+      </video>
+
+      <audio controls preload="metadata">
+        <source src="../media/welcome-note.mp3" type="audio/mpeg" />
+        <p>Your browser does not support HTML5 audio. <a href="../media/welcome-note.mp3" download>Download the audio</a>.</p>
+      </audio>
+    </section>
+
+    <section aria-labelledby="location-heading">
+      <h3 id="location-heading">Venue Location</h3>
+      <iframe
+        title="Haramaya University Location Map"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=42.0200%2C9.3900%2C42.0500%2C9.4200&amp;layer=mapnik"
+        width="600"
+        height="350"
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haramaya Tech &amp; Coding Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
