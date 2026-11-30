@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Registration form with HTML5 native validation for Haramaya Tech & Coding Hub." />
+  <title>Register | Semantic Multi-Page Website</title>
+</head>
+<body>
+  <header>
+    <h1>Semantic Multi-Page Website</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Member Registration</h2>
+
+    <form action="/submit" method="post">
+      <fieldset>
+        <legend>Personal &amp; Account Details</legend>
+
+        <p>
+          <label for="full-name">Full Name</label><br />
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            required
+            minlength="3"
+            maxlength="80"
+          />
+        </p>
+
+        <p>
+          <label for="email">Email Address</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="phone">Phone Number</label><br />
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+          />
+        </p>
+
+        <p>
+          <label for="birth-date">Date of Birth</label><br />
+          <input
+            type="date"
+            id="birth-date"
+            name="birth_date"
+            min="1950-01-01"
+            max="2015-12-31"
+          />
+        </p>
+
+        <p>
+          <label for="experience-years">Years of Coding Practice</label><br />
+          <input
+            type="number"
+            id="experience-years"
+            name="experience_years"
+            min="0"
+            max="50"
+          />
+        </p>
+
+        <p>
+          <label for="username">Username</label><br />
+          <input
+            type="text"
+            id="username"
+            name="username"
+            pattern="[A-Za-z0-9]{4,16}"
+            title="Use 4 to 16 letters or numbers only, with no spaces."
+          />
+        </p>
+
+        <p>
+          <label for="password">Password</label><br />
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+          />
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Track &amp; Preferences</legend>
+
+        <fieldset>
+          <legend>Preferred Learning Mode</legend>
+          <p>
+            <input type="radio" id="mode-onsite" name="learning_mode" value="onsite" />
+            <label for="mode-onsite">On-site</label>
+          </p>
+          <p>
+            <input type="radio" id="mode-hybrid" name="learning_mode" value="hybrid" />
+            <label for="mode-hybrid">Hybrid</label>
+          </p>
+          <p>
+            <input type="radio" id="mode-online" name="learning_mode" value="online" />
+            <label for="mode-online">Online</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="track">Primary Track</label><br />
+          <select id="track" name="track">
+            <option value="">-- Select a track --</option>
+            <option value="frontend">Frontend Development</option>
+            <option value="backend">Backend &amp; Databases</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="cybersecurity">Cybersecurity</option>
+          </select>
+        </p>
+
+        <p>
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes" />
+          <label for="newsletter">Send me weekly workshop updates</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="terms" name="terms" value="accepted" required />
+          <label for="terms">I agree to the code of conduct and terms (required)</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Submit Registration</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haramaya Tech &amp; Coding Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
