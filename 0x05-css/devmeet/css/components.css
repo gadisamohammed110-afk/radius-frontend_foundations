@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+p {
+    font-size: 1em;
+}
+
+.hero {
+    height: 240px;
+    background-image: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.card {
+    background-color: white;
+    border-radius: var(--radius-md);
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.25rem;
+}
+
+.card__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.schedule-wrap {
+    height: 200px;
+    overflow: auto;
+    border: 1px solid #cccccc;
+}
+
+.button {
+    background-color: var(--color-primary);
+    color: white;
+    border: 0;
+    border-radius: var(--radius-md);
+    padding: var(--space-sm) var(--space-lg);
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.navlink {
+    color: var(--color-primary);
+    font-weight: 400;
+}
