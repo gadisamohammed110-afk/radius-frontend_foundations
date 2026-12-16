@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f4f4f4;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.pageheader {
+    padding: 20px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #ddd;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.navlink {
+    color: #0756a5;
+    text-decoration: none;
+}
+
+.pagemain {
+    padding: 20px 0;
+}
+
+#about {
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 16px;
+    border: 1px solid #ccc;
+    margin: 12px 0;
+    background-color: #fff;
+}
+
+.card p {
+    margin: 8px 0 0;
+}
+
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.schedule th,
+.schedule td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+.pagesidebar {
+    padding: 16px;
+    background-color: #e8eef5;
+}
+
+.page__footer {
+    padding: 16px;
+    text-align: center;
+}

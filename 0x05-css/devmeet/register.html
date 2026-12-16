@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - DevMeet</title>
+    <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+    <div class="page">
+        <header class="pageheader">
+            <h1>Register for DevMeet</h1>
+            <nav class="nav">
+                <a class="navlink" href="index.html">Home</a>
+                <a class="navlink" href="index.html#about">About</a>
+                <a class="navlink" href="index.html#speakers">Speakers</a>
+            </nav>
+        </header>
+
+        <main class="pagemain">
+            <section>
+                <h2>Event Registration</h2>
+                <form class="form" action="#" method="post">
+                    <p>
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="ticket">Ticket Type</label>
+                        <select id="ticket" name="ticket">
+                            <option value="standard">Standard</option>
+                            <option value="vip">VIP</option>
+                        </select>
+                    </p>
+
+                    <button class="button" type="submit">Register</button>
+                </form>
+            </section>
+        </main>
+
+        <aside class="pagesidebar">
+            <h2>Venue</h2>
+            <p>Radius Training Center</p>
+        </aside>
+
+        <footer class="page__footer">
+            <p>&copy; 2026 DevMeet</p>
+        </footer>
+    </div>
+</body>
+</html>
