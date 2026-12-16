@@ -1,0 +1,78 @@
+/* Task 4: Flexbox and Grid Layout */
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.form__actions {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.form__actions .button {
+    flex: 1;
+}
+
+.page {
+    display: grid;
+    grid-template-columns: 1fr 240px;
+    grid-template-areas:
+        "header header"
+        "main sidebar"
+        "footer footer";
+    gap: var(--space-md);
+}
+
+.page__header {
+    grid-area: header;
+}
+
+.page__main {
+    grid-area: main;
+    min-width: 0;
+}
+
+.page__sidebar {
+    grid-area: sidebar;
+}
+
+.page__footer {
+    grid-area: footer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+}
+
+.card--featured {
+    grid-column: span 2;
+}
+
+@media (max-width: 700px) {
+    .page {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar"
+            "footer";
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card--featured {
+        grid-column: span 1;
+    }
+}
