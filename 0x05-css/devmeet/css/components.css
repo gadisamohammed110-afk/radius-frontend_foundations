@@ -74,3 +74,62 @@ p {
     color: var(--color-primary);
     font-weight: 400;
 }
+
+/* Task 3: Positioning and Interactive States */
+
+.page__header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.card {
+    position: relative;
+}
+
+.card--featured {
+    border: 2px solid var(--color-accent);
+}
+
+.card__badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--color-accent);
+    color: #222;
+    padding: 4px 10px;
+    border-radius: var(--radius-md);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.navlink:hover,
+.button:hover {
+    background-color: var(--color-accent);
+    color: #222;
+}
+
+.navlink:focus,
+.button:focus,
+.form input:focus,
+.form select:focus {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+.schedule tbody tr:nth-child(even) {
+    background-color: #e8eef5;
+}
+
+.schedule tbody tr:first-child {
+    font-weight: 700;
+}
+
+.formlabel--required::after {
+    content: " *";
+    color: red;
+}
+
+.hero__title::before {
+    content: "“";
+}
